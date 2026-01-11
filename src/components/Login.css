@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: url('b.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;
+  height: 100vh;
+  padding-left: 50px; 
+}
+
+.form-box {
+  background: linear-gradient(135deg, #003366, #ff6600, #ffcc00, #ff66b2); 
+  padding: 30px; 
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  width: 500px; 
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  border: 3px solid #ffcc00; 
+}
+
+.form-box input {
+  width: calc(100% - 20px); 
+  padding: 15px;
+  margin: 15px 10px; 
+  border: none;
+  border-radius: 8px;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.form-box button {
+  padding: 15px 30px;
+  background-color: #ffcc00;
+  color: #003366;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.form-box button:hover {
+  background-color: #ff6600;
+  color: white;
+}
+
+.link-box {
+  margin-top: 20px;
+  color: white;
+  font-size: 16px;
+}
+
+.link-box a {
+  color: #ff66b2; 
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-box a:hover {
+  color: #ffcc00;
+}
+
+
+body {
+  margin: 0;
+  padding: 0;
+  background: url('b.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: flex-start; 
+  align-items: center;
+  height: 100vh;
+  padding-left: 50px; 
+}
+
+.form-box {
+  background: linear-gradient(135deg, #003366, #ff6600, #ffcc00, #ff66b2); 
+  padding: 30px; /* Kutuyu büyüt */
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  width: 500px; 
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  border: 3px solid #ffcc00; 
+}
+
+.form-box input {
+  width: calc(100% - 20px); 
+  padding: 15px;
+  margin: 15px 0px; 
+  border: none;
+  border-radius: 8px;
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.form-box button {
+  padding: 15px 30px;
+  background-color: #ffcc00;
+  color: #003366;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.form-box button:hover {
+  background-color: #ff6600;
+  color: white;
+}
+
+.link-box {
+  margin-top: 20px;
+  color: white;
+  font-size: 16px;
+}
+
+.link-box a {
+  color: #d00042; 
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-box a:hover {
+  color: #ffcc00;
+}
